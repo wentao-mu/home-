@@ -1,0 +1,1 @@
+-- Local development seed file. Admin users are created through Supabase Auth.
